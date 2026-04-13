@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+venv_310/
+venv_wsl/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model and data files
+*.keras
+*.h5
+*.pkl
+*.pickle
+
+# Logs and results
+logs/
+results/
+training.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config
+config.yaml
+.env
